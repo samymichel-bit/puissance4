@@ -1,10 +1,13 @@
 # Puissance 4 : Du Prototype C++11 vers l'Application Mobile Flutter
 
+[![Deployer sur GitHub Pages](https://github.com/samymichel-bit/puissance4/actions/workflows/pages.yml/badge.svg)](https://github.com/samymichel-bit/puissance4/actions/workflows/pages.yml)
 ![Langages : Dart | C++11 | TypeScript](https://img.shields.io/badge/Langages-Dart%20%7C%20C%2B%2B11-0F5132)
 ![Architecture : POO & Moteur Pur](https://img.shields.io/badge/Architecture-Moteur%20Decouple-C98A1A)
 ![Licence : MIT](https://img.shields.io/badge/Licence-MIT-475569)
 
-Projet academique de **Puissance 4** demarre en **C++11** (Programmation Orientee Objet) et porte vers une application tactile multiplateforme sous **Flutter / Dart** avec tests d'invariants et multijoueur reseau local.
+- **Version web jouable (GitHub Pages)** : [samymichel-bit.github.io/puissance4/](https://samymichel-bit.github.io/puissance4/)
+
+Projet academique de **Puissance 4** demarre en **C++11** (Programmation Orientee Objet) et porte vers une application tactile multiplateforme sous **Flutter / Dart** et **React / Vite** avec tests d'invariants et multijoueur reseau local.
 
 ---
 
