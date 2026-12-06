@@ -1,7 +1,7 @@
-# Decision Record — DR-02 : Découpage architectural du moteur et isolation de la logique métier
+# Decision Record : DR-02 : Découpage architectural du moteur et isolation de la logique métier
 
 **Date** : 7 septembre 2026  
-**Phase concernée** : Phase 2 — Refactorisation du moteur du jeu  
+**Phase concernée** : Phase 2 - Refactorisation du moteur du jeu  
 
 ## Problème actuel
 Dans le code C++ d'origine, les règles du jeu, les flux d'entrées/sorties console (`std::cout`, `std::cin`) et la boucle d'événements synchrone sont entremêlés dans `Grille`, `JoueurHumain` et `Puissance4`. Cette imbrication empêche d'intégrer le moteur dans une interface graphique réactive ou mobile sans effets de bord.

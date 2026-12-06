@@ -1,4 +1,4 @@
-# Decision Record — DR-01 : Choix de la stack technologique cible pour le portage mobile
+# Decision Record : DR-01 : Choix de la stack technologique cible pour le portage mobile
 
 **Date** : 6 septembre 2026  
 **Phase concernée** : Transition Phase 0 / Phase 1 vers Phase 2 & 4  
@@ -11,7 +11,7 @@ Le C++ console ne fournit aucun composant d'interface utilisateur pour mobile. L
 
 ## Options envisagées
 
-### Option A — Flutter / Dart (Retenue)
+### Option A : Flutter / Dart (Retenue)
 - **Avantages** :
   - Framework réactif moderne avec un écosystème riche pour les jeux de plateau 2D légers.
   - Animations déclaratives de haute qualité (chute de jetons à 60/120 fps, transitions d'écrans).
@@ -22,12 +22,12 @@ Le C++ console ne fournit aucun composant d'interface utilisateur pour mobile. L
 - **Complexité estimée** : Modérée.
 - **Impact sur le reste du projet** : Port propre de la logique métier stabilisée en Dart, conservation stricte des algorithmes (gravité, alignements, IA à 3 niveaux).
 
-### Option B — Android Natif (Kotlin / Jetpack Compose)
+### Option B : Android Natif (Kotlin / Jetpack Compose)
 - **Avantages** : Intégration 100% Android native, possibilité de garder le code C++ via NDK/JNI.
 - **Inconvénients** : Complexité du bridging JNI, développement limité à Android.
 - **Complexité estimée** : Élevée (overhead NDK).
 
-### Option C — C++ avec moteur 2D léger (SDL2 / Raylib)
+### Option C : C++ avec moteur 2D léger (SDL2 / Raylib)
 - **Avantages** : Réutilisation directe du code C++.
 - **Inconvénients** : Rendu graphique bas niveau, adaptation tactile et cycle de vie mobile complexes.
 - **Complexité estimée** : Élevée pour une interface mobile soignée.

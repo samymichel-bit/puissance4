@@ -1,7 +1,7 @@
-# Decision Record — DR-05 : Persistance des statistiques, optimisations et packaging de release
+# Decision Record : DR-05 : Persistance des statistiques, optimisations et packaging de release
 
 **Date** : 7 septembre 2026  
-**Phase concernée** : Phase 7 & 8 — Persistance, optimisation et distribution  
+**Phase concernée** : Phase 7 & 8 - Persistance, optimisation et distribution  
 
 ## Problème actuel
 Pour offrir une expérience de jeu mobile complète et pérenne ("un jeu mobile top"), le joueur doit pouvoir :

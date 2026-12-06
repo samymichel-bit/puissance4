@@ -1,7 +1,7 @@
-# Decision Record — DR-03 : Architecture de l'interface mobile Flutter tactile et responsive
+# Decision Record : DR-03 : Architecture de l'interface mobile Flutter tactile et responsive
 
 **Date** : 7 septembre 2026  
-**Phase concernée** : Phase 3 & 4 — Interface et ergonomie mobile  
+**Phase concernée** : Phase 3 & 4 - Interface et ergonomie mobile  
 
 ## Problème actuel
 Le jeu nécessite une interface visuelle interactive pour smartphones et tablettes, respectant les contraintes d'ergonomie mobile :

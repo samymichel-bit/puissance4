@@ -1,4 +1,4 @@
-# Puissance 4 — Du Prototype C++ vers l'Application Mobile Flutter
+# Puissance 4 : Du Prototype C++ vers l'Application Mobile Flutter
 
 Projet de **Puissance 4** modernisé à partir du prototype scolaire initial en C++11 ([samymichel-bit/puissance4](https://github.com/samymichel-bit/puissance4)), transformé en une application mobile tactile, animée et performante sous **Flutter / Dart** selon une méthodologie rigoureuse de non-régression en 8 phases.
 

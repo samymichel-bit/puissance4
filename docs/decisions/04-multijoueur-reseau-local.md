@@ -1,7 +1,7 @@
-# Decision Record — DR-04 : Architecture du multijoueur local entre deux appareils
+# Decision Record : DR-04 : Architecture du multijoueur local entre deux appareils
 
 **Date** : 7 septembre 2026  
-**Phase concernée** : Phase 6 — Multijoueur local entre appareils  
+**Phase concernée** : Phase 6 - Multijoueur local entre appareils  
 
 ## Problème actuel
 Permettre à deux joueurs disposant chacun de leur smartphone de s'affronter sur une même partie de Puissance 4 sans passer par un serveur cloud tiers (pouvant fonctionner hors-ligne sur un même réseau Wi-Fi ou partage de connexion 4G/5G / Hotspot local).

@@ -1,7 +1,7 @@
-# Decision Record — DR-06 : Intégration audio, thèmes multiples, icône et signature Play Store
+# Decision Record : DR-06 : Intégration audio, thèmes multiples, icône et signature Play Store
 
 **Date** : 7 septembre 2026  
-**Phase concernée** : Phase 8+ — Finitions complètes, personnalisation et distribution  
+**Phase concernée** : Phase 8+ - Finitions complètes, personnalisation et distribution  
 
 ## Problème actuel
 Pour maximiser l'attractivité et l'expérience utilisateur mobile, le jeu doit proposer :
